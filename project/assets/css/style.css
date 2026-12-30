@@ -21,7 +21,7 @@ header {
 }
 
 nav {
-    background-color: rgb(0, 255, 34);
+    background-color: rgb(0, 60, 255);
 }
 
 nav a {
@@ -67,7 +67,7 @@ header, footer {
 footer {
     display: flex;
     justify-content: center;
-    background-color: crimson;
+    background-color: rgb(73, 20, 220);
 }
 
 main {
@@ -76,7 +76,7 @@ main {
   gap: 1.5rem;
   max-width: 900px;
   margin: 2rem auto;
-  background-color: lightsalmon;
+  background-color: rgb(122, 184, 255);
 }
 
 img {
@@ -90,7 +90,7 @@ form {
   background: #f1faee;
   padding: 1rem;
   border-radius: 6px;
-  background-color: tomato;
+  background-color: rgb(71, 83, 255);
 }
 
 label {
